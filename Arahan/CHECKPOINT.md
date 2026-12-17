@@ -2,7 +2,7 @@
 
 ## 17 Desember 2026 — Persiapan repository GitHub
 
-- Pengguna meminta inisialisasi dan push pertama ke `Rendom-user/Tubes_Komput`; remote diperiksa dan belum memiliki commit sebelum pengiriman.
+- Pengguna meminta inisialisasi dan push pertama ke `Rendom-user/Tubes_Komput`; remote diperiksa dan belum memiliki commit sebelum pengiriman. Commit awal `5ecd1aa` berhasil dikirim ke branch `main`.
 - `.env`, dependensi, hasil build, dan berkas sementara dikecualikan melalui `.gitignore`; hanya `.env.example` disertakan. Jangan memasukkan kredensial ke Git.
 - Lint, TypeScript, dan build produksi lulus pada pemeriksaan sebelumnya. Uji arsip melalui UI, pengembalian oleh admin, NFC/QR fisik, dan deployment masih belum selesai; offline ditunda, Telegram belum dibangun.
 
