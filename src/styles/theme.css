@@ -1,0 +1,14 @@
+/* Pemetaan token TapIn ke utilitas Tailwind v4. */
+@theme inline {
+  --color-tapin-primary: var(--tapin-primary);
+  --color-tapin-primary-dark: var(--tapin-primary-dark);
+  --color-tapin-canvas: var(--tapin-canvas);
+  --color-tapin-surface: var(--tapin-surface);
+  --color-tapin-text: var(--tapin-text);
+  --color-tapin-muted: var(--tapin-muted);
+  --color-tapin-border: var(--tapin-border);
+  --font-tapin: var(--tapin-font-sans);
+  --radius-tapin-card: var(--tapin-radius-card);
+  --radius-tapin-feature: var(--tapin-radius-feature);
+  --radius-tapin-pill: var(--tapin-radius-pill);
+}

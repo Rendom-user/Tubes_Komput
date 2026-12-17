@@ -1,0 +1,102 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  STUDENT
+  ADMIN
+}
+
+enum CopyStatus {
+  AVAILABLE
+  BORROWED
+  READING_ROOM_ONLY
+  MAINTENANCE
+}
+
+enum LoanStatus {
+  ACTIVE
+  RETURNED
+}
+
+model User {
+  id           String   @id @default(uuid()) @db.Uuid
+  name         String
+  studentId    String?  @unique
+  email        String   @unique
+  passwordHash String
+  role         Role     @default(STUDENT)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  sessions     Session[]
+}
+
+model Book {
+  id              String     @id @default(uuid()) @db.Uuid
+  isArchived      Boolean    @default(false)
+  title           String
+  author          String
+  isbn            String?
+  publisher       String?
+  publicationYear Int?
+  description     String?
+  createdAt       DateTime   @default(now())
+  updatedAt       DateTime   @updatedAt
+  copies          BookCopy[]
+}
+
+model BookCopy {
+  id            String     @id @default(uuid()) @db.Uuid
+  bookId        String     @db.Uuid
+  copyCode      String     @unique
+  shelfLocation String
+  status        CopyStatus @default(AVAILABLE)
+  createdAt     DateTime   @default(now())
+  updatedAt     DateTime   @updatedAt
+  book          Book       @relation(fields: [bookId], references: [id], onDelete: Restrict)
+  loans         Loan[]
+}
+
+model Loan {
+  id         String     @id @default(uuid()) @db.Uuid
+  userId     String     @db.Uuid
+  bookCopyId String     @db.Uuid
+  borrowedAt DateTime   @default(now())
+  dueAt      DateTime
+  returnedAt DateTime?
+  status     LoanStatus @default(ACTIVE)
+  createdAt  DateTime   @default(now())
+  updatedAt  DateTime   @updatedAt
+  profile    Profile    @relation(fields: [userId], references: [authUserId], onDelete: Restrict)
+  bookCopy   BookCopy   @relation(fields: [bookCopyId], references: [id], onDelete: Restrict)
+
+  @@index([userId, status])
+  @@index([bookCopyId, status])
+}
+
+model Session {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @db.Uuid
+  tokenHash String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+// Identitas dikelola Supabase Auth. Akses profil melalui server yang terverifikasi.
+model Profile {
+  authUserId String   @id @db.Uuid
+  name       String
+  studentId  String?  @unique
+  role       Role     @default(STUDENT)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  loans      Loan[]
+}
+

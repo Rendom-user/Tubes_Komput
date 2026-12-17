@@ -1,0 +1,18 @@
+/* Nilai selaras dengan tokens.json; perbarui keduanya bila token berubah. */
+:root {
+  --tapin-primary: #245c48;
+  --tapin-primary-dark: #173a30;
+  --tapin-canvas: #f8f8f0;
+  --tapin-surface: #fffefa;
+  --tapin-text: #173a30;
+  --tapin-muted: #53665c;
+  --tapin-border: #dce5d8;
+  --tapin-visual: #f1f4e9;
+  --tapin-visual-glow: #dce8d8;
+  --tapin-font-sans: Inter, Manrope, "Segoe UI", Arial, sans-serif;
+  --tapin-radius-card: 30px;
+  --tapin-radius-feature: 45px;
+  --tapin-radius-pill: 52px;
+  --tapin-shadow-card: 0 27px 104px rgba(0, 0, 0, .09);
+  --tapin-shadow-nav: 0 8px 30px rgba(0, 0, 0, .07);
+}
