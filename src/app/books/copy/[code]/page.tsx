@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { connection } from "next/server";
-import { notFound, redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { db } from "@/lib/db";
 import { copyDetailPath, isValidCopyCode } from "@/lib/copy-code";
 import { FlashBanner } from "@/components/ui/flash-banner";
@@ -67,7 +67,6 @@ async function CopyDetail({
   if (!isValidCopyCode(code)) notFound();
 
   const user = await getCurrentUser();
-  if (!user) redirect(`/login?next=${encodeURIComponent(copyDetailPath(code))}`);
 
   const copy = await db.bookCopy.findUnique({
       where: { copyCode: code },

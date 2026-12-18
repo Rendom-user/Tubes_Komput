@@ -1,5 +1,7 @@
 # Arsitektur dan struktur kode
 
+**Pembaruan akses terbaru:** halaman detail eksemplar bersifat publik untuk mendukung tautan QR/NFC; katalog dan pemindai tetap memeriksa sesi di server. Peminjaman dan pengembalian tetap divalidasi dan diotorisasi di server.
+
 **Pembaruan 18 Desember 2026:** katalog, detail buku dan pemindai memeriksa sesi pengguna di server. Akses tanpa sesi diarahkan ke login, dengan tujuan kembali dibatasi ke rute aplikasi yang dikenal. Ketentuan akses publik katalog pada catatan lama di bawah telah digantikan.
 
 ## Stack usulan — belum diputuskan tim

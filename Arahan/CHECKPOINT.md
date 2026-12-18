@@ -1,5 +1,11 @@
 # Checkpoint proyek TapIn
 
+## Akses publik untuk detail buku dari tautan
+
+- Atas arahan terbaru pengguna, detail buku `/books/copy/[code]` dapat dilihat tanpa login ketika membuka tautan QR/NFC atau tautan langsung. Katalog, pemindai, akun dan transaksi tetap meminta login; pinjam tetap memerlukan profil dan NIM, dan identitas peminjam hanya ditampilkan kepada pihak berwenang.
+- `npm run lint` dan `npm run build` lulus. Pemeriksaan server produksi lokal tanpa sesi menunjukkan BK-001 menampilkan detail dan tombol masuk untuk meminjam, sedangkan katalog mengirim redirect login dalam respons streaming.
+- Uji setelah deployment: buka tautan buku tanpa sesi, pastikan informasi buku muncul dan tombol pinjam meminta login; buka katalog tanpa sesi dan pastikan diarahkan ke login. QR/NFC fisik serta alur OAuth masih perlu dikonfirmasi pengguna.
+
 ## 18 Desember 2026 — Simulasi NFC pada landing
 
 - Menambahkan ilustrasi animasi ponsel mendekat ke stiker NFC putih di kiri atas buku; ini simulasi, bukan pembacaan NFC. Mendukung pengaturan reduced motion. Menghapus bagian target rancangan proposal dari landing atas permintaan pengguna.
