@@ -1,5 +1,11 @@
 # Checkpoint proyek TapIn
 
+## 18 Desember 2026 — Login untuk fitur aplikasi
+
+- Atas permintaan pengguna, katalog `/books`, detail buku hasil tap/scan, dan pemindai `/scan` kini memeriksa sesi di server dan mengarahkan pengguna tanpa sesi ke login. Landing, login, dan halaman informasi tetap publik.
+- Tujuan kembali setelah login dibatasi ke daftar rute internal dan kode eksemplar yang valid; login Google/email dapat kembali ke katalog, pemindai, atau buku yang dipilih. Otorisasi admin dan transaksi tetap diperiksa di server.
+- `npm run lint` dan `npm run build` lulus. Uji HTTP tanpa sesi pada server produksi lokal menunjukkan redirect login dalam streaming untuk `/books`, `/scan`, dan `/books/copy/BK-001` (HTTP 200 karena streaming). Uji login terautentikasi, kembali ke buku setelah OAuth, dan scan fisik pada deployment masih diperlukan.
+
 ## 18 Desember 2026 — Kartu menu dashboard
 
 - Menambahkan ikon berbeda, tombol berbentuk pil, dan respons hover/fokus pada kartu menu dashboard; palet hijau-krem dan tata letak responsif dipertahankan. Tampilan nyata setelah deployment perlu diperiksa pengguna.

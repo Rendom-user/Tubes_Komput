@@ -2,10 +2,10 @@
 import { FormEvent, useState } from "react";
 import { ArrowRight, Mail, LockKeyhole } from "lucide-react";
 import { createClient } from "@/lib/supabase/browser";
+import { safeAuthReturn } from "@/lib/auth-return";
 
 function returnPath() {
-  const value = new URLSearchParams(window.location.search).get("next") ?? "/";
-  return /^\/books\/copy\/[a-zA-Z0-9_-]+$/.test(value) ? value : "/dashboard";
+  return safeAuthReturn(new URLSearchParams(window.location.search).get("next"));
 }
 
 export function LoginForm() {

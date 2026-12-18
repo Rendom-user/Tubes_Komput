@@ -1,5 +1,7 @@
 # Arsitektur dan struktur kode
 
+**Pembaruan 18 Desember 2026:** katalog, detail buku dan pemindai memeriksa sesi pengguna di server. Akses tanpa sesi diarahkan ke login, dengan tujuan kembali dibatasi ke rute aplikasi yang dikenal. Ketentuan akses publik katalog pada catatan lama di bawah telah digantikan.
+
 ## Stack usulan — belum diputuskan tim
 
 | Lapisan | Usulan |

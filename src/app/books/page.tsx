@@ -2,9 +2,12 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { connection } from "next/server";
 import { db } from "@/lib/db";
+import { getCurrentUser } from "@/server/access";
+import { redirect } from "next/navigation";
 
 async function Catalog({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
   await connection();
+  if (!(await getCurrentUser())) redirect("/login?next=%2Fbooks");
   const params = await searchParams;
   const query = typeof params.q === "string" ? params.q.trim().slice(0, 100) : "";
   const books = await db.book.findMany({

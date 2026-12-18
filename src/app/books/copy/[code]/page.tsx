@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { connection } from "next/server";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { db } from "@/lib/db";
 import { copyDetailPath, isValidCopyCode } from "@/lib/copy-code";
 import { FlashBanner } from "@/components/ui/flash-banner";
@@ -66,8 +66,10 @@ async function CopyDetail({
   const [{ code }, query] = await Promise.all([params, searchParams]);
   if (!isValidCopyCode(code)) notFound();
 
-  const [copy, user] = await Promise.all([
-    db.bookCopy.findUnique({
+  const user = await getCurrentUser();
+  if (!user) redirect(`/login?next=${encodeURIComponent(copyDetailPath(code))}`);
+
+  const copy = await db.bookCopy.findUnique({
       where: { copyCode: code },
       select: {
         id: true,
@@ -85,9 +87,7 @@ async function CopyDetail({
           },
         },
       },
-    }),
-    getCurrentUser(),
-  ]);
+    });
 
   if (!copy || copy.book.isArchived) notFound();
 

@@ -28,6 +28,8 @@ Dampak / dokumen yang diperbarui:
 
 ## Arah autentikasi yang disepakati
 
+**Pembaruan 18 Desember 2026:** pengguna meminta login sebelum memakai fitur aplikasi, termasuk katalog, pemindai, dan detail buku setelah tap. Ini menggantikan ketentuan lama di bawah yang mengizinkan tamu melihat detail buku. Setelah login, pengguna diarahkan kembali ke tujuan yang aman.
+
 - Gunakan Supabase Auth untuk login Google dan pendaftaran/login email serta password. Akun baru adalah mahasiswa; pemberian peran admin harus dilakukan secara aman oleh pengelola.
 - Pengguna yang belum login boleh melihat detail buku, tetapi harus login dan melengkapi profil termasuk NIM sebelum peminjaman. Setelah login, kembalikan pengguna ke halaman buku yang dipindai.
 - Simpan profil dan peran TapIn di database, terhubung ke identitas Supabase Auth. Jangan menyimpan password sendiri. Validasi hak admin di server.
