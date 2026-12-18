@@ -1,5 +1,11 @@
 # Checkpoint proyek TapIn
 
+## 18 Desember 2026 — Simulasi NFC pada landing
+
+- Menambahkan ilustrasi animasi ponsel mendekat ke stiker NFC putih di kiri atas buku; ini simulasi, bukan pembacaan NFC. Mendukung pengaturan reduced motion. Menghapus bagian target rancangan proposal dari landing atas permintaan pengguna.
+- `npm run lint` dan `npm run build` lulus; tampilan visual di browser masih perlu diperiksa pengguna.
+
+
 ## 18 Desember 2026 — Pelacakan keterlambatan
 
 - Hari terlambat ditampilkan pada pinjaman aktif, detail buku untuk peminjam/admin, dashboard admin, dan riwayat pengembalian pengguna. Hitungan berasal dari selisih waktu tenggat ke sekarang atau waktu kembali; setiap bagian dari 24 jam setelah tenggat dihitung satu hari. Belum ada nominal atau pembayaran denda.

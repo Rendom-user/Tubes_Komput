@@ -9,8 +9,8 @@ import {
   CharacteristicsMarquee,
   ClosingCtaSection,
   LandingFooter,
-  ProjectTargetsSection,
 } from "./closing-sections";
+import { NfcDemo } from "./nfc-demo";
 import { useReducedMotionPref } from "./primitives";
 
 if (typeof window !== "undefined") {
@@ -301,7 +301,7 @@ export function TapInLanding({
         <HeroSection heroCtaSlot={heroCtaSlot} reduced={reduced} onNav={handleNav} />
         <CharacteristicsMarquee />
         <WorkflowCanvas reduced={reduced} />
-        <ProjectTargetsSection />
+        <NfcDemo />
         <ClosingCtaSection closingCtaSlot={closingCtaSlot} />
       </main>
       <LandingFooter onNav={handleNav} />

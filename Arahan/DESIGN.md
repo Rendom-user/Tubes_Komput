@@ -1,5 +1,8 @@
 # Desain antarmuka TapIn
 
+Landing menyajikan simulasi NFC ilustratif dengan stiker putih di kiri atas buku dan ponsel yang mendekat; animasi menghormati preferensi pengurangan gerak. Bagian target proposal tidak ditampilkan.
+
+
 Dashboard pengguna menempatkan area NFC hijau sebagai aksi utama, disertai akses QR/kode dan kartu navigasi lain; tata letak menyesuaikan layar ponsel.
 
 Kartu menu dashboard memiliki ikon sesuai fungsi, tombol berbentuk pil, dan indikator fokus untuk navigasi keyboard.
