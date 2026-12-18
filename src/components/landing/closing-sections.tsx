@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { ShieldCheck } from "lucide-react";
+import { ArrowUpRight, ShieldCheck } from "lucide-react";
 import {
   FOOTER_COLUMNS,
   LANDING_IMAGES,
@@ -91,8 +91,8 @@ export function ClosingCtaSection({
             <span>halaman baru?</span>
           </h2>
           <p className="tp-cta-text" data-reveal="">
-            Masuk ke akunmu, lengkapi profil serta NIM, dan akses dashboard TapIn selagi modul
-            katalog dan pemindaian diselesaikan.
+            Masuk ke akunmu, lengkapi profil serta NIM, dan gunakan katalog, pemindai NFC/QR,
+            serta dashboard TapIn.
           </p>
           <div className="tp-cta-action" data-reveal="">
             {closingCtaSlot}
@@ -136,7 +136,7 @@ export function LandingFooter({
             Prototipe sistem peminjaman buku perpustakaan mandiri berbasis stiker NFC NTAG213 dan QR
             Code.
           </p>
-          <span className="tp-status">Autentikasi aktif · Fitur sirkulasi dalam pengembangan</span>
+          <span className="tp-status">Login &amp; sirkulasi aktif · Antrean offline ditunda</span>
         </div>
 
         {FOOTER_COLUMNS.map((column) => (
@@ -146,11 +146,17 @@ export function LandingFooter({
               {column.links.map((link) => (
                 <li key={link.label}>
                   {link.external ? (
-                    <a href={link.href} target="_blank" rel="noreferrer">
-                      {link.label}
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="tp-foot-ext"
+                    >
+                      <span>{link.label}</span>
+                      <ArrowUpRight size={13} aria-hidden="true" />
                     </a>
                   ) : link.href.startsWith("/") ? (
-                    <Link href={link.href} className={link.href === "/help" ? "tp-help-link" : undefined}>{link.label}</Link>
+                    <Link href={link.href}>{link.label}</Link>
                   ) : (
                     <a href={link.href} onClick={(e) => onNav(link.href, e)}>
                       {link.label}

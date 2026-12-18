@@ -1,5 +1,13 @@
 # Checkpoint proyek TapIn
 
+## Perapihan footer dan kontras CTA landing — 18 Desember 2026
+
+- Menyeragamkan tautan **Bantuan** (`/help`) dengan gaya teks tautan footer lainnya (menghapus kelas tombol kapsul `.tp-help-link` yang sebelumnya menonjol sendiri) dan menyeimbangkan tiga kolom menjadi 4 tautan per kolom (`Jelajahi`, `Akun & Layanan`, `Informasi & Sumber`).
+- Merapikan visual footer: gradasi transisi tipis, garis pemisah di bawah kolom tautan, badge status berbentuk kapsul lembut hijau-krem, animasi garis bawah saat hover (dengan dukungan `prefers-reduced-motion`), dan ikon `ArrowUpRight` untuk tautan eksternal GitHub.
+- Memperbarui teks status footer dan deskripsi CTA penutup agar sesuai kondisi aktual (login, katalog, pemindai, dan sirkulasi sudah ada; antrean offline ditunda), serta memperkuat gradasi gelap bagian bawah foto CTA agar teks jaminan lebih terbaca.
+- File diubah: `src/components/landing/tapin-landing-data.ts`, `src/components/landing/closing-sections.tsx`, `src/styles/landing.css`, `Arahan/DESIGN.md`, `Arahan/CHECKPOINT.md`.
+- Pemeriksaan: `npm run lint` dan `npx tsc --noEmit --incremental false` lulus (kode keluar `0`). `npm run build` tidak dijalankan ulang; tampilan visual browser/HP dan deployment Vercel belum diperiksa (perubahan masih lokal, belum di-commit/push).
+
 ## Halaman Bantuan terpisah
 
 - Bagian FAQ dipindahkan dari landing ke `/help`; tombol Bantuan tersedia di footer. Isi pertanyaan dan kontak tetap tersedia di halaman tersebut. Lint dan build lulus; tampilan browser setelah deployment perlu diperiksa.

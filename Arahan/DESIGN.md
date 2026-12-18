@@ -4,7 +4,7 @@ Favicon memakai simbol tiga tumpukan buku hijau dan titik emas dari logo TapIn, 
 
 Header dashboard juga memakai simbol tumpukan buku dan titik emas untuk menyelaraskan identitas dengan landing dan favicon.
 
-Halaman `/help` menyediakan pertanyaan umum berbasis elemen `details` dan akses kontak pengelola; tautan Bantuan di footer landing membuka halaman tersebut.
+Halaman `/help` menyediakan pertanyaan umum berbasis elemen `details` dan akses kontak pengelola; tautan **Bantuan** di footer landing memakai gaya teks tautan yang seragam dengan tautan lain (tanpa border kapsul terpisah). Footer landing tersusun dalam tiga kolom seimbang (`Jelajahi`, `Akun & Layanan`, `Informasi & Sumber`, masing-masing 4 tautan) dengan badge status kapsul lembut hijau-krem, garis pemisah tipis di atas wordmark `tapin.`, dan gradasi gelap lebih kuat di bagian bawah foto CTA penutup agar teks jaminan mudah terbaca.
 
 Landing menyajikan simulasi NFC ilustratif dengan stiker putih di kiri atas buku dan ponsel yang mendekat; animasi menghormati preferensi pengurangan gerak. Bagian target proposal tidak ditampilkan.
 

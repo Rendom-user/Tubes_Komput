@@ -232,25 +232,24 @@ export const FOOTER_COLUMNS = [
       { label: "Tentang TapIn", href: "#tentang", external: false },
       { label: "Pratinjau Alur", href: "#produk", external: false },
       { label: "Karakteristik", href: "#karakteristik", external: false },
-      { label: "Bantuan", href: "/help", external: false },
       { label: "Mulai Akses", href: "#mulai", external: false },
     ],
   },
   {
-    title: "Akun & Aplikasi",
+    title: "Akun & Layanan",
     links: [
       { label: "Masuk atau Daftar", href: "/login", external: false },
       { label: "Dashboard", href: "/dashboard", external: false },
       { label: "Profil Mahasiswa", href: "/profile", external: false },
-      { label: "Kebijakan Privasi", href: "/privacy", external: false },
-      { label: "Syarat Penggunaan", href: "/terms", external: false },
+      { label: "Bantuan", href: "/help", external: false },
     ],
   },
   {
-    title: "Sistem & Sumber",
+    title: "Informasi & Sumber",
     links: [
-      { label: "Arsitektur NFC & QR", href: "#produk", external: false },
-      { label: "Antrean Offline", href: "#produk", external: false },
+      { label: "Kebijakan Privasi", href: "/privacy", external: false },
+      { label: "Syarat Penggunaan", href: "/terms", external: false },
+      { label: "Alur NFC & QR", href: "#produk", external: false },
       {
         label: "Repository GitHub",
         href: "https://github.com/Rendom-user/Tubes_Komput",
