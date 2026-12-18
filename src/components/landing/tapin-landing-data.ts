@@ -81,6 +81,7 @@ export const LANDING_NAV_LINKS: TapInNavLink[] = [
   { label: "Tentang", href: "#tentang" },
   { label: "Alur Sistem", href: "#produk" },
   { label: "Karakteristik", href: "#karakteristik" },
+  { label: "Bantuan", href: "#bantuan" },
   { label: "Mulai", href: "#mulai" },
 ];
 
@@ -232,6 +233,7 @@ export const FOOTER_COLUMNS = [
       { label: "Tentang TapIn", href: "#tentang", external: false },
       { label: "Pratinjau Alur", href: "#produk", external: false },
       { label: "Karakteristik", href: "#karakteristik", external: false },
+      { label: "Bantuan", href: "#bantuan", external: false },
       { label: "Mulai Akses", href: "#mulai", external: false },
     ],
   },

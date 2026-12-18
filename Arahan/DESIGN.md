@@ -1,5 +1,7 @@
 # Desain antarmuka TapIn
 
+Landing memiliki bagian Bantuan dengan pertanyaan umum berbasis elemen `details` dan akses kontak pengelola; menu navigasi serta footer mengarah ke bagian tersebut.
+
 Landing menyajikan simulasi NFC ilustratif dengan stiker putih di kiri atas buku dan ponsel yang mendekat; animasi menghormati preferensi pengurangan gerak. Bagian target proposal tidak ditampilkan.
 
 

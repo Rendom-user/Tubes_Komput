@@ -1,5 +1,9 @@
 # Checkpoint proyek TapIn
 
+## Bantuan pada landing page
+
+- Menambahkan menu Bantuan dan bagian pertanyaan umum yang dapat dibuka/tutup tentang login, NFC/QR, peminjaman, pengembalian, tenggat, dan keterlambatan; kontak memakai email dukungan yang telah dicantumkan. `npm run lint` dan `npm run build` lulus; tampilan visual browser belum diperiksa.
+
 ## Perbaikan keamanan setelah pemeriksaan — 18 Desember 2026
 
 - Menambahkan kunci baris `Book` sebelum peminjaman dan pengarsipan, dengan urutan lock judul lalu eksemplar untuk mencegah pengarsipan bersamaan dengan transaksi pinjam. Uji read-only dua transaksi pada BK-001 memverifikasi transaksi kedua menunggu lock; pengujian penuh aksi paralel masih diperlukan.
