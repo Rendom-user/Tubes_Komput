@@ -1,5 +1,7 @@
 # Keputusan dan pertanyaan terbuka
 
+**18 Desember 2026 — Keterlambatan:** pengguna meminta jumlah hari terlambat dilacak; nominal denda ditunda. Implementasi awal menghitung setiap periode 24 jam yang dimulai setelah waktu tenggat sebagai satu hari, dan mempertahankan hitungan berdasarkan waktu kembali dalam riwayat.
+
 Catat keputusan dengan tanggal, alasan, pihak yang menyepakati, dan dampaknya. Usulan dari percakapan belum otomatis menjadi keputusan tim.
 
 | Topik | Status | Pertanyaan / usulan |

@@ -1,5 +1,10 @@
 # Checkpoint proyek TapIn
 
+## 18 Desember 2026 — Pelacakan keterlambatan
+
+- Hari terlambat ditampilkan pada pinjaman aktif, detail buku untuk peminjam/admin, dashboard admin, dan riwayat pengembalian pengguna. Hitungan berasal dari selisih waktu tenggat ke sekarang atau waktu kembali; setiap bagian dari 24 jam setelah tenggat dihitung satu hari. Belum ada nominal atau pembayaran denda.
+- Uji batas hitung pada saat sebelum, tepat, dan setelah tenggat serta batas 24 jam lulus; `npm run lint` dan `npm run build` lulus. Pengujian browser terautentikasi dan transaksi terlambat nyata masih diperlukan.
+
 ## 18 Desember 2026 — Login untuk fitur aplikasi
 
 - Atas permintaan pengguna, katalog `/books`, detail buku hasil tap/scan, dan pemindai `/scan` kini memeriksa sesi di server dan mengarahkan pengguna tanpa sesi ke login. Landing, login, dan halaman informasi tetap publik.

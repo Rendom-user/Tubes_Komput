@@ -6,7 +6,8 @@ import { db } from "@/lib/db";
 import { copyDetailPath } from "@/lib/copy-code";
 import { FlashBanner } from "@/components/ui/flash-banner";
 import { getCurrentUser } from "@/server/access";
-import { formatIndonesianDate, isLoanOverdue } from "@/server/services/loans";
+import { formatIndonesianDate, currentOverdueDays } from "@/server/services/loans";
+import { overdueDays } from "@/lib/overdue";
 import { returnBookAction } from "@/app/books/copy/[code]/actions";
 
 const TX_PARAMS = ["tx"];
@@ -82,6 +83,7 @@ async function LoansContent({
           <h2>Pinjaman aktif</h2>
           <span>{activeLoans.length} buku</span>
         </div>
+        <p className="loan-empty-note">Hari keterlambatan dihitung dari waktu tenggat; setiap bagian dari 24 jam dihitung satu hari. Nominal denda belum ditetapkan.</p>
         {activeLoans.length === 0 ? (
           <div className="catalog-empty">
             <h3>Tidak ada pinjaman aktif</h3>
@@ -95,13 +97,13 @@ async function LoansContent({
         ) : (
           <div className="loan-list">
             {activeLoans.map((loan) => {
-              const overdue = isLoanOverdue(loan.dueAt);
+              const overdue = currentOverdueDays(loan.dueAt);
               return (
                 <article key={loan.id} className="loan-card">
                   <div>
                     <div className="loan-tags">
                       <span className={`catalog-status ${overdue ? "is-overdue" : "is-borrowed"}`}>
-                        {overdue ? "Terlambat" : "Aktif"}
+                        {overdue ? `Terlambat ${overdue} hari` : "Aktif"}
                       </span>
                       <span className="loan-code">{loan.bookCopy.copyCode}</span>
                     </div>
@@ -156,6 +158,7 @@ async function LoansContent({
                     Dipinjam {formatIndonesianDate(loan.borrowedAt)} · Dikembalikan{" "}
                     {loan.returnedAt ? formatIndonesianDate(loan.returnedAt) : "—"}
                   </p>
+                  {loan.returnedAt && overdueDays(loan.dueAt, loan.returnedAt) > 0 && <p className="loan-dates">Terlambat {overdueDays(loan.dueAt, loan.returnedAt)} hari saat dikembalikan.</p>}
                 </div>
                 <Link href={copyDetailPath(loan.bookCopy.copyCode)} className="loan-link">
                   Lihat buku ↗

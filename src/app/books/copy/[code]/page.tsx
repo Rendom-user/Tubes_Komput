@@ -7,7 +7,7 @@ import { copyDetailPath, isValidCopyCode } from "@/lib/copy-code";
 import { FlashBanner } from "@/components/ui/flash-banner";
 import { getCurrentUser, getProfileByAuthUser } from "@/server/access";
 import { LOAN_DURATION_DAYS } from "@/server/loan-policy";
-import { formatIndonesianDate, isLoanOverdue } from "@/server/services/loans";
+import { formatIndonesianDate, currentOverdueDays } from "@/server/services/loans";
 import { borrowBookAction, returnBookAction } from "./actions";
 
 const TX_PARAMS = ["tx"];
@@ -119,7 +119,7 @@ async function CopyDetail({
           : "Dalam perbaikan";
   const feedback = query.tx ? txMessages[query.tx] : null;
   const loginHref = `/login?next=${encodeURIComponent(copyDetailPath(copy.copyCode))}`;
-  const isOverdue = Boolean(activeLoan && isLoanOverdue(activeLoan.dueAt));
+  const daysLate = activeLoan ? currentOverdueDays(activeLoan.dueAt) : 0;
 
   return (
     <article className="catalog-detail">
@@ -210,7 +210,7 @@ async function CopyDetail({
               <p className="catalog-notice">
                 Anda sedang meminjam eksemplar ini. Tenggat pengembalian:{" "}
                 <strong>{formatIndonesianDate(activeLoan.dueAt)}</strong>
-                {isOverdue ? " (Terlambat)" : ""}.
+                {daysLate ? ` (Terlambat ${daysLate} hari)` : ""}.
               </p>
               <button type="submit" className="catalog-action-btn">
                 Kembalikan buku
@@ -225,7 +225,7 @@ async function CopyDetail({
                 Sedang dipinjam oleh <strong>{activeLoan.profile.name}</strong>
                 {activeLoan.profile.studentId ? ` (${activeLoan.profile.studentId})` : ""}. Tenggat:{" "}
                 <strong>{formatIndonesianDate(activeLoan.dueAt)}</strong>
-                {isOverdue ? " (Terlambat)" : ""}.
+                {daysLate ? ` (Terlambat ${daysLate} hari)` : ""}.
               </p>
               <button type="submit" className="catalog-action-btn">
                 Proses pengembalian (admin)

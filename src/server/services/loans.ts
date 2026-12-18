@@ -1,6 +1,7 @@
 import "server-only";
 import { db } from "@/lib/db";
 import { isValidCopyCode } from "@/lib/copy-code";
+import { overdueDays } from "@/lib/overdue";
 import {
   ALLOW_ADMIN_RETURN,
   LOAN_DURATION_DAYS,
@@ -250,6 +251,10 @@ export async function returnLoan({
 
 export function isLoanOverdue(dueAt: Date): boolean {
   return dueAt.getTime() < Date.now();
+}
+
+export function currentOverdueDays(dueAt: Date): number {
+  return overdueDays(dueAt, new Date());
 }
 
 export function formatIndonesianDate(value: Date): string {
