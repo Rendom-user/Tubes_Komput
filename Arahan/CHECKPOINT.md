@@ -1,5 +1,11 @@
 # Checkpoint proyek TapIn
 
+## Pembaruan README — 18 Desember 2026
+
+- Memperbarui `README.md` agar sesuai kondisi aktual per 18 Desember 2026: daftar rute & aturan akses terbaru (`/books/copy/[code]` publik; katalog/scan/akun/transaksi login), deployment Vercel (`https://tubes-komput.vercel.app`), aturan transaksi & keterlambatan, override `effect@3.22.6`, status pengujian aktual vs yang belum diuji, serta penundaan antrean offline. Tabel **Anggota tim** dipertahankan.
+- File diubah: `README.md`, `Arahan/CHECKPOINT.md`.
+- Tidak ada perubahan kode aplikasi atau pengujian ulang kode dalam sesi dokumentasi ini; perubahan masih lokal (belum di-commit/push).
+
 ## Penyeragaman kapitalisasi logo `TapIn.` — 18 Desember 2026
 
 - Mengganti seluruh penulisan logo dan wordmark yang terlihat dari `tapin.` menjadi `TapIn.` pada landing page (navbar, menu mobile, brand footer, dan wordmark besar footer), `/dashboard`, `/admin`, `/books`, `/books/copy/[code]`, `/loans`, `/scan`, `/help`, dan `/login`. Nama file gambar, kelas CSS, serta identifier kode tidak diubah.
