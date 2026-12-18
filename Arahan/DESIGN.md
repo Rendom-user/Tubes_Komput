@@ -2,6 +2,8 @@
 
 Favicon memakai simbol tiga tumpukan buku hijau dan titik emas dari logo TapIn, dengan latar krem.
 
+Header dashboard juga memakai simbol tumpukan buku dan titik emas untuk menyelaraskan identitas dengan landing dan favicon.
+
 Landing memiliki bagian Bantuan dengan pertanyaan umum berbasis elemen `details` dan akses kontak pengelola; menu navigasi serta footer mengarah ke bagian tersebut.
 
 Landing menyajikan simulasi NFC ilustratif dengan stiker putih di kiri atas buku dan ponsel yang mendekat; animasi menghormati preferensi pengurangan gerak. Bagian target proposal tidak ditampilkan.

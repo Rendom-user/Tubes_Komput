@@ -1,5 +1,9 @@
 # Checkpoint proyek TapIn
 
+## Penyelarasan ikon header dashboard
+
+- Mengganti simbol huruf pada header dashboard menjadi ikon tumpukan buku hijau dan titik emas agar sesuai dengan logo landing dan favicon. `npm run lint` dan `npm run build` lulus; tampilan browser setelah deployment perlu diperiksa.
+
 ## Favicon TapIn
 
 - Mengganti `src/app/favicon.ico` bawaan dengan ikon buku bertumpuk hijau dan titik emas berdasarkan logo TapIn yang sudah ada. File ICO menyertakan beberapa ukuran; penampilan di tab browser dan pembaruan cache setelah deployment perlu dicek pengguna.
