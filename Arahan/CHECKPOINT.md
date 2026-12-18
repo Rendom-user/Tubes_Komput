@@ -1,5 +1,12 @@
 # Checkpoint proyek TapIn
 
+## 18 Desember 2026 — Tampilan halaman profil
+
+- Menindaklanjuti screenshot pengguna: halaman `/profile` tampil tanpa tata letak dan gaya formulir pada website yang sudah di-deploy. Halaman memakai kelas utilitas lama yang tidak terlihat pada hasil pengguna; penyebab detail pipeline CSS belum dipastikan.
+- `src/app/profile/page.tsx`, `profile-form.tsx`, dan `profile.module.css`: mengganti kelas lama dengan CSS module terisolasi, memperjelas formulir nama dan NIM, serta menambahkan tautan kembali ke dashboard. Fungsi simpan dan validasi server tetap sama.
+- `npm run lint`, `npm run build`, dan `npx tsc --noEmit --incremental false` lulus. Pemeriksaan TypeScript pertama bersamaan dengan build gagal karena file `.next/types` sedang dibuat ulang; pengulangan setelah build lulus.
+- Setelah deployment, pengguna perlu memuat ulang `/profile` dan memeriksa tampilan serta penyimpanan profil; uji browser terautentikasi belum dijalankan oleh Codex.
+
 ## 18 Desember 2026 — Halaman kebijakan dan deployment
 
 - Pengguna melaporkan deployment Vercel berhasil pada `https://tubes-komput.vercel.app` dan redirect Supabase sudah diatur; login online belum diverifikasi dalam sesi ini.

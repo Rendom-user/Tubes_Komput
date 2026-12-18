@@ -1,0 +1,16 @@
+.page { min-height: 100vh; display: flex; align-items: flex-start; justify-content: center; padding: clamp(36px, 8vw, 96px) 20px; background: #f8f8f0; color: #173a30; }
+.card { width: 100%; max-width: 540px; padding: clamp(26px, 6vw, 48px); border: 1px solid #dce5d8; border-radius: 18px; background: #fffefa; box-shadow: 0 14px 36px rgba(23, 58, 48, .06); }
+.back { display: inline-block; color: #356a54; font-size: 14px; font-weight: 600; text-decoration: none; }
+.back:hover { text-decoration: underline; }
+.eyebrow { margin: 42px 0 12px; color: #708b78; font-size: 11px; font-weight: 700; letter-spacing: .14em; }
+.title { margin: 0; font: normal clamp(36px, 7vw, 48px)/1.1 Georgia, serif; letter-spacing: -.035em; }
+.title span { color: #cda348; }
+.description { margin: 14px 0 0; color: #708276; font-size: 14px; line-height: 1.6; }
+.form { display: grid; gap: 20px; margin-top: 32px; }
+.label { display: grid; gap: 8px; color: #244c3e; font-size: 13px; font-weight: 700; }
+.input { width: 100%; min-width: 0; padding: 13px 14px; border: 1px solid #cedbcf; border-radius: 8px; background: #fff; color: #173a30; font: inherit; font-weight: 400; }
+.input:focus-visible, .submit:focus-visible, .back:focus-visible { outline: 3px solid #a9ceb5; outline-offset: 2px; }
+.submit { min-height: 48px; padding: 12px 20px; border: 0; border-radius: 8px; background: #235b48; color: white; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.submit:hover { background: #194735; }
+.submit:disabled { opacity: .6; cursor: wait; }
+.message { margin: 0; color: #356a54; font-size: 14px; line-height: 1.5; }

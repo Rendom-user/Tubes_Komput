@@ -139,3 +139,7 @@ Halaman `/loans` (`Pinjaman saya`) menampilkan daftar pinjaman aktif (dengan pen
 
 Halaman `/scan` menggunakan tiga tab (`NFC`, `Kamera QR`, `Kode`) dengan palet hijau-krem TapIn, pesan panduan jelas saat Web NFC tidak tersedia (khususnya iPhone/desktop) atau kamera ditolak, serta tombol `Coba lagi`. Pada `/admin`, setiap eksemplar aktif dilengkapi pratinjau QR berbasis `<canvas>` dan unduh PNG dengan URL identik untuk stiker `NTAG213`.
 
+# Pembaruan profil — 18 Desember 2026
+
+Halaman `/profile` menggunakan CSS module terpisah: latar krem, kartu putih, judul serif hijau, serta kolom nama dan NIM yang jelas dan responsif. Aksi simpan dan pesan hasil tetap tersedia.
+
