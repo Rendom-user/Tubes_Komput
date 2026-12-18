@@ -2,6 +2,8 @@
 
 Dashboard pengguna menempatkan area NFC hijau sebagai aksi utama, disertai akses QR/kode dan kartu navigasi lain; tata letak menyesuaikan layar ponsel.
 
+Kartu menu dashboard memiliki ikon sesuai fungsi, tombol berbentuk pil, dan indikator fokus untuk navigasi keyboard.
+
 Dokumen ini adalah arahan awal, belum merupakan desain final atau hasil pengujian pengguna. Prioritasnya membuat alur scan dan transaksi mudah dipahami pada ponsel, serta dashboard admin nyaman pada laptop.
 
 ## Prinsip

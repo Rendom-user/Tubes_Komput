@@ -1,5 +1,10 @@
 # Checkpoint proyek TapIn
 
+## 18 Desember 2026 — Kartu menu dashboard
+
+- Menambahkan ikon berbeda, tombol berbentuk pil, dan respons hover/fokus pada kartu menu dashboard; palet hijau-krem dan tata letak responsif dipertahankan. Tampilan nyata setelah deployment perlu diperiksa pengguna.
+- `npm run lint` dan `npm run build` lulus; pemeriksaan visual browser belum dilakukan oleh Codex.
+
 ## 18 Desember 2026 — Fokus NFC pada dashboard
 
 - Dashboard menampilkan area NFC yang lebih menonjol dengan tombol menuju pemindai, alternatif QR/kode, dan tata letak responsif. Kartu katalog, pinjaman, profil, dan admin tetap tersedia.
