@@ -1,5 +1,9 @@
 # Checkpoint proyek TapIn
 
+## Favicon TapIn
+
+- Mengganti `src/app/favicon.ico` bawaan dengan ikon buku bertumpuk hijau dan titik emas berdasarkan logo TapIn yang sudah ada. File ICO menyertakan beberapa ukuran; penampilan di tab browser dan pembaruan cache setelah deployment perlu dicek pengguna.
+
 ## Bantuan pada landing page
 
 - Menambahkan menu Bantuan dan bagian pertanyaan umum yang dapat dibuka/tutup tentang login, NFC/QR, peminjaman, pengembalian, tenggat, dan keterlambatan; kontak memakai email dukungan yang telah dicantumkan. `npm run lint` dan `npm run build` lulus; tampilan visual browser belum diperiksa.

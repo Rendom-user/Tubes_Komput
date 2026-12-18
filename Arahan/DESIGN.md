@@ -1,5 +1,7 @@
 # Desain antarmuka TapIn
 
+Favicon memakai simbol tiga tumpukan buku hijau dan titik emas dari logo TapIn, dengan latar krem.
+
 Landing memiliki bagian Bantuan dengan pertanyaan umum berbasis elemen `details` dan akses kontak pengelola; menu navigasi serta footer mengarah ke bagian tersebut.
 
 Landing menyajikan simulasi NFC ilustratif dengan stiker putih di kiri atas buku dan ponsel yang mendekat; animasi menghormati preferensi pengurangan gerak. Bagian target proposal tidak ditampilkan.
