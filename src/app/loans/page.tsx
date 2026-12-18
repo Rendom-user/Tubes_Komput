@@ -181,7 +181,7 @@ export default function LoansPage({
     <main className="catalog-page">
       <header className="catalog-header">
         <Link href="/" className="catalog-logo">
-          tapin<span>.</span>
+          TapIn<span>.</span>
         </Link>
         <nav className="scan-nav" aria-label="Navigasi pinjaman">
           <Link href="/scan">Scan NFC/QR</Link>

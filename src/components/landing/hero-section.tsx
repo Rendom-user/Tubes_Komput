@@ -82,7 +82,7 @@ export function LandingNav({
       >
         <TapInMark size={22} />
         <span>
-          tapin<span className="tp-brand-dot">.</span>
+          TapIn<span className="tp-brand-dot">.</span>
         </span>
       </Link>
 
@@ -131,7 +131,7 @@ export function LandingNav({
             <span className="tp-brand">
               <TapInMark size={22} />
               <span>
-                tapin<span className="tp-brand-dot">.</span>
+                TapIn<span className="tp-brand-dot">.</span>
               </span>
             </span>
             <button

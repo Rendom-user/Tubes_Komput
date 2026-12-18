@@ -129,7 +129,7 @@ export function LandingFooter({
           <span className="tp-brand">
             <TapInMark size={22} />
             <span>
-              tapin<span className="tp-brand-dot">.</span>
+              TapIn<span className="tp-brand-dot">.</span>
             </span>
           </span>
           <p>
@@ -171,7 +171,7 @@ export function LandingFooter({
 
       <div className="tp-foot-word" aria-hidden="true">
         <span className="tp-foot-word-text" data-foot-word="">
-          tapin<em className="tp-foot-dot">.</em>
+          TapIn<em className="tp-foot-dot">.</em>
         </span>
       </div>
 

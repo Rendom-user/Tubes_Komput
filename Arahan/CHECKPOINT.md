@@ -1,5 +1,11 @@
 # Checkpoint proyek TapIn
 
+## Penyeragaman kapitalisasi logo `TapIn.` — 18 Desember 2026
+
+- Mengganti seluruh penulisan logo dan wordmark yang terlihat dari `tapin.` menjadi `TapIn.` pada landing page (navbar, menu mobile, brand footer, dan wordmark besar footer), `/dashboard`, `/admin`, `/books`, `/books/copy/[code]`, `/loans`, `/scan`, `/help`, dan `/login`. Nama file gambar, kelas CSS, serta identifier kode tidak diubah.
+- File diubah: `src/components/landing/hero-section.tsx`, `src/components/landing/closing-sections.tsx`, `src/app/dashboard/page.tsx`, `src/app/admin/page.tsx`, `src/app/books/page.tsx`, `src/app/books/copy/[code]/page.tsx`, `src/app/loans/page.tsx`, `src/app/scan/page.tsx`, `src/app/help/page.tsx`, `src/app/login/page.tsx`, `Arahan/DESIGN.md`, `Arahan/CHECKPOINT.md`.
+- Pemeriksaan: pencarian case-sensitive `tapin[.<]` di `src/` menghasilkan `0` temuan; `npm run lint` dan `npx tsc --noEmit --incremental false` lulus (kode keluar `0`). `npm run build` dan tampilan visual di browser/HP belum dicek ulang. Perubahan masih lokal (belum di-commit/push).
+
 ## Perapihan footer dan kontras CTA landing — 18 Desember 2026
 
 - Menyeragamkan tautan **Bantuan** (`/help`) dengan gaya teks tautan footer lainnya (menghapus kelas tombol kapsul `.tp-help-link` yang sebelumnya menonjol sendiri) dan menyeimbangkan tiga kolom menjadi 4 tautan per kolom (`Jelajahi`, `Akun & Layanan`, `Informasi & Sumber`).

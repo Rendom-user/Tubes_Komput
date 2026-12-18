@@ -16,7 +16,7 @@ export default function ScanPage() {
     <main className="scan-page">
       <header className="catalog-header">
         <Link href="/" className="catalog-logo">
-          tapin<span>.</span>
+          TapIn<span>.</span>
         </Link>
         <nav className="scan-nav" aria-label="Navigasi pemindai">
           <Link href="/books">Katalog</Link>
