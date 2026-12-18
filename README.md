@@ -62,4 +62,6 @@ Instalasi dependensi menjalankan `prisma generate` melalui `postinstall`, karena
 
 ## Supabase
 
+Halaman informasi pengguna tersedia di `/privacy` dan `/terms`, dengan tautan pada footer halaman awal. Tinjau isinya sesuai praktik pengelolaan data sebelum mengajukan verifikasi Google.
+
 Koneksi `DATABASE_URL`, `NEXT_PUBLIC_SUPABASE_URL`, dan `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` disimpan di `.env` lokal, yang tidak boleh dibagikan atau di-commit. Lima migrasi sudah diterapkan di proyek Supabase yang digunakan untuk pengembangan; data buku contoh dan riwayat uji dapat ada di sana. Jangan mereset database untuk menjalankan proyek.

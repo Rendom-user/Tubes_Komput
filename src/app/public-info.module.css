@@ -1,0 +1,9 @@
+.page { min-height: 100vh; padding: 48px 24px 80px; background: #f7f7ef; color: #183b31; }
+.content { max-width: 760px; margin: 0 auto; padding: clamp(24px, 5vw, 56px); background: #fffefa; border: 1px solid #dce7dc; border-radius: 24px; line-height: 1.7; }
+.content h1 { margin: 12px 0; font-size: clamp(2.1rem, 6vw, 3.5rem); line-height: 1.1; }
+.content h2 { margin: 32px 0 8px; font-size: 1.25rem; }
+.content p + p { margin-top: 14px; }
+.content a { color: #22614c; text-decoration: underline; overflow-wrap: anywhere; }
+.back { display: inline-block; margin-bottom: 38px; }
+.label { color: #4d7867; font-size: .75rem; font-weight: 700; letter-spacing: .12em; }
+.date { margin-bottom: 24px; color: #61776c; font-size: .9rem; }

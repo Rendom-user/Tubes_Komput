@@ -241,6 +241,8 @@ export const FOOTER_COLUMNS = [
       { label: "Masuk atau Daftar", href: "/login", external: false },
       { label: "Dashboard", href: "/dashboard", external: false },
       { label: "Profil Mahasiswa", href: "/profile", external: false },
+      { label: "Kebijakan Privasi", href: "/privacy", external: false },
+      { label: "Syarat Penggunaan", href: "/terms", external: false },
     ],
   },
   {

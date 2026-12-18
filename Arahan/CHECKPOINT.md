@@ -1,5 +1,12 @@
 # Checkpoint proyek TapIn
 
+## 18 Desember 2026 — Halaman kebijakan dan deployment
+
+- Pengguna melaporkan deployment Vercel berhasil pada `https://tubes-komput.vercel.app` dan redirect Supabase sudah diatur; login online belum diverifikasi dalam sesi ini.
+- Menambahkan `/privacy` dan `/terms`, tautan pada footer landing, serta gaya bersama. Kontak menggunakan email dukungan yang diberikan pengguna pada pengaturan Google. Kebijakan disusun sesuai implementasi yang diketahui dan perlu ditinjau pengelola, terutama penghapusan dan retensi data, sebelum verifikasi publik Google.
+- Pemeriksaan `npm run lint`, `npx tsc --noEmit --incremental false`, dan `npm run build` lulus; build menghasilkan rute statis `/privacy` dan `/terms`. Tampilan browser dan deployment baru belum diverifikasi saat pencatatan ini.
+- Berikutnya: pastikan deployment baru selesai, buka kedua halaman dan masukkan URL ke Google Cloud Branding. Tambahkan origin Vercel ke OAuth client, pertahankan callback Supabase, dan uji login serta peminjaman melalui Vercel.
+
 ## 17 Desember 2026 — Persiapan repository GitHub
 
 - Pengguna meminta inisialisasi dan push pertama ke `Rendom-user/Tubes_Komput`; remote diperiksa dan belum memiliki commit sebelum pengiriman. Commit awal `5ecd1aa` berhasil dikirim ke branch `main`.
