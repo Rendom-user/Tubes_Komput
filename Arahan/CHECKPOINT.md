@@ -1,5 +1,21 @@
 # Checkpoint proyek TapIn
 
+## Perbaikan keamanan setelah pemeriksaan — 18 Desember 2026
+
+- Menambahkan kunci baris `Book` sebelum peminjaman dan pengarsipan, dengan urutan lock judul lalu eksemplar untuk mencegah pengarsipan bersamaan dengan transaksi pinjam. Uji read-only dua transaksi pada BK-001 memverifikasi transaksi kedua menunggu lock; pengujian penuh aksi paralel masih diperlukan.
+- Menambahkan header `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, dan `Permissions-Policy` melalui Next.js; header telah terverifikasi pada server produksi lokal. CSP belum diterapkan dan memerlukan desain serta uji kompatibilitas OAuth.
+- Memaksa paket turunan `@prisma/config > effect` ke 3.22.6 untuk advisory GHSA-7589-6fvf-x4pw tanpa downgrade Prisma; `npm install` dan `prisma generate` berhasil, `npm audit --omit=dev` melaporkan 0 kerentanan pada saat pengujian. Override harus ditinjau kembali pada upgrade Prisma.
+- `npm run lint` dan `npm run build` lulus. Login Google, kamera QR, header produksi, pengujian race lengkap, IDOR lintas akun dan pembatasan laju masih memerlukan verifikasi. NIM tetap diisi sendiri dan belum diverifikasi institusi; keputusan integrasi dan data acuan belum tersedia.
+
+## Pemeriksaan keamanan terbatas — 18 Desember 2026
+
+- Pemeriksaan read-only pada deployment tanpa sesi: `/admin`, `/books`, `/loans`, `/profile`, dan `/scan` menampilkan redirect login melalui streaming; formulir admin tidak teramati. Detail BK-001 publik sesuai keputusan. Callback tanpa code dengan `next` eksternal menuju login lokal; alur callback dengan code valid belum diuji.
+- Supabase REST menggunakan publishable key tanpa sesi menolak pembacaan `Profile`, `Loan`, `Book`, `BookCopy`, dan `_prisma_migrations` (401 / 42501); tidak ada data yang diubah. Pengujian peran authenticated dan seluruh kebijakan RLS belum dilakukan.
+- `npm audit --omit=dev`: tiga entri high (`effect` dan rantai `@prisma/config`/`prisma`) merujuk satu advisory ReDoS GHSA-7589-6fvf-x4pw. Eksploitabilitas pada alur aplikasi belum dibuktikan; audit menyarankan perubahan major Prisma sehingga jangan melakukan downgrade otomatis tanpa evaluasi.
+- Header `Content-Security-Policy`, `X-Frame-Options`, dan `X-Content-Type-Options` tidak teramati pada respons yang diuji. Perlu evaluasi dan konfigurasi yang kompatibel dengan Next.js dan OAuth.
+- Potensi race condition antara pengarsipan judul dan peminjaman perlu pengujian konkurensi: peminjaman mengunci eksemplar sedangkan pengarsipan mengubah judul berdasarkan pemeriksaan status. Belum ada bukti eksploitasi atau perubahan data dari pemeriksaan ini.
+- Login mahasiswa tidak memverifikasi kepemilikan NIM ke institusi; peran admin perlu terus ditetapkan oleh pengelola. Pengujian pengguna non-admin terhadap server actions, IDOR lintas akun, pembatasan laju dan pemindaian keamanan menyeluruh belum dilakukan. Hasil ini bukan sertifikasi aman.
+
 ## Akses publik untuk detail buku dari tautan
 
 - Atas arahan terbaru pengguna, detail buku `/books/copy/[code]` dapat dilihat tanpa login ketika membuka tautan QR/NFC atau tautan langsung. Katalog, pemindai, akun dan transaksi tetap meminta login; pinjam tetap memerlukan profil dan NIM, dan identitas peminjam hanya ditampilkan kepada pihak berwenang.

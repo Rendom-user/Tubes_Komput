@@ -294,7 +294,10 @@ export async function archiveBook(form: FormData) {
   try {
     const bookId = id(form, "bookId");
     const archive = text(form, "archive", 5) === "true";
-    const result = await db.book.updateMany({ where: { id: bookId, ...(archive ? { copies: { none: { OR: [{ status: "BORROWED" }, { loans: { some: { status: "ACTIVE" } } }] } } } : {}) }, data: { isArchived: archive } });
+    const result = await db.$transaction(async (tx) => {
+      await tx.$queryRaw`SELECT "id" FROM "Book" WHERE "id" = ${bookId}::uuid FOR UPDATE`;
+      return tx.book.updateMany({ where: { id: bookId, ...(archive ? { copies: { none: { OR: [{ status: "BORROWED" }, { loans: { some: { status: "ACTIVE" } } }] } } } : {}) }, data: { isArchived: archive } });
+    });
     changed = result.count === 1;
   } catch { finish("book_error"); }
   finish(changed ? "saved" : "archive_blocked");

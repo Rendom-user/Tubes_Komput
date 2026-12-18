@@ -83,6 +83,9 @@ export async function borrowCopy({
         }
       }
 
+      // Lock the title first, matching archiveBook, so archival and borrowing cannot race.
+      await tx.$queryRaw`SELECT b."id" FROM "Book" b JOIN "BookCopy" c ON c."bookId" = b."id" WHERE c."copyCode" = ${code} FOR UPDATE OF b`;
+
       // Kunci baris eksemplar agar dua peminjam bersamaan tidak dapat meminjam buku yang sama.
       const copies = await tx.$queryRaw<
         Array<{
