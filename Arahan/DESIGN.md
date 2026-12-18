@@ -1,5 +1,7 @@
 # Desain antarmuka TapIn
 
+Dashboard pengguna menempatkan area NFC hijau sebagai aksi utama, disertai akses QR/kode dan kartu navigasi lain; tata letak menyesuaikan layar ponsel.
+
 Dokumen ini adalah arahan awal, belum merupakan desain final atau hasil pengujian pengguna. Prioritasnya membuat alur scan dan transaksi mudah dipahami pada ponsel, serta dashboard admin nyaman pada laptop.
 
 ## Prinsip

@@ -1,5 +1,11 @@
 # Checkpoint proyek TapIn
 
+## 18 Desember 2026 — Fokus NFC pada dashboard
+
+- Dashboard menampilkan area NFC yang lebih menonjol dengan tombol menuju pemindai, alternatif QR/kode, dan tata letak responsif. Kartu katalog, pinjaman, profil, dan admin tetap tersedia.
+- `npm run lint` dan `npm run build` lulus; build mencakup pemeriksaan TypeScript. Tampilan visual browser belum diperiksa oleh Codex.
+- NFC fisik dan tampilan akun terautentikasi pada berbagai perangkat tetap memerlukan pengujian pengguna.
+
 ## 18 Desember 2026 — Tampilan halaman profil
 
 - Menindaklanjuti screenshot pengguna: halaman `/profile` tampil tanpa tata letak dan gaya formulir pada website yang sudah di-deploy. Halaman memakai kelas utilitas lama yang tidak terlihat pada hasil pengguna; penyebab detail pipeline CSS belum dipastikan.
