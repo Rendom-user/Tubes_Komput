@@ -150,7 +150,7 @@ export function LandingFooter({
                       {link.label}
                     </a>
                   ) : link.href.startsWith("/") ? (
-                    <Link href={link.href}>{link.label}</Link>
+                    <Link href={link.href} className={link.href === "/help" ? "tp-help-link" : undefined}>{link.label}</Link>
                   ) : (
                     <a href={link.href} onClick={(e) => onNav(link.href, e)}>
                       {link.label}

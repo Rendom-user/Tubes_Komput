@@ -1,5 +1,9 @@
 # Checkpoint proyek TapIn
 
+## Halaman Bantuan terpisah
+
+- Bagian FAQ dipindahkan dari landing ke `/help`; tombol Bantuan tersedia di footer. Isi pertanyaan dan kontak tetap tersedia di halaman tersebut. Lint dan build lulus; tampilan browser setelah deployment perlu diperiksa.
+
 ## Penyelarasan ikon header dashboard
 
 - Mengganti simbol huruf pada header dashboard menjadi ikon tumpukan buku hijau dan titik emas agar sesuai dengan logo landing dan favicon. `npm run lint` dan `npm run build` lulus; tampilan browser setelah deployment perlu diperiksa.

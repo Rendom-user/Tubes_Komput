@@ -1446,6 +1446,9 @@
 .tp-foot-col a:hover {
   color: var(--tp-ink);
 }
+.tp-foot-col a.tp-help-link { display: inline-flex; margin-top: 4px; padding: 10px 16px; border: 1px solid #a9c4ae; border-radius: 999px; color: #20583f; font-weight: 700; }
+.tp-foot-col a.tp-help-link:hover { background: #e6efe3; }
+.tp-foot-col a.tp-help-link:focus-visible { outline: 3px solid #d5ab55; outline-offset: 3px; }
 .tp-foot-word {
   margin-top: 44px;
   padding: 8px 16px 26px;
